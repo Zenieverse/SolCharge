@@ -3,7 +3,16 @@ SolCharge World, directly addresses the challenge of creating immersive, incenti
 
 https://gemini.google.com/share/5615e26f61ca
 
+![IMG_1324](https://github.com/user-attachments/assets/cdb8a809-7bd1-42da-a513-1d7fba0078f8)
+
+
 https://gemini.google.com/share/7dd505e5ce12
+
+![IMG_1325](https://github.com/user-attachments/assets/1e9fff9a-01ca-4c29-829f-bfc87a5b84ad)
+
+
+<img width="1536" height="1024" alt="IMG_1319" src="https://github.com/user-attachments/assets/2c328cbe-bfc0-4a84-bb42-34121d7fc48f" />
+
 
 This action costs the user 500 DCP and simulates the user consuming power/services. A portion of this DCP is then rewarded to the plot owner, creating the passive income loop (virtual_charge).
 
